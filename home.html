@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home – MyWebsite</title>
+  <link rel="stylesheet" href="/public/css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="/home" class="logo">MyWebsite</a>
+    <ul>
+      <li><a href="/home" class="active">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h1>Welcome to <span>MyWebsite</span></h1>
+    <p>A simple web server built with Node.js — handling routes, serving pages, and managing errors the right way.</p>
+  </section>
+
+  <!-- Main Content -->
+  <main>
+    <h2 class="section-title">What We <span>Offer</span></h2>
+    <p class="section-subtitle">Explore what this project demonstrates.</p>
+
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="icon">🚀</div>
+        <h3>Fast Routing</h3>
+        <p>Each URL path is mapped to its own HTML file using a clean, modular router — no frameworks, just the Node.js <code>http</code> module.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🛡️</div>
+        <h3>Error Handling</h3>
+        <p>Any unknown route is gracefully caught and returns a custom 404 page instead of crashing the server or showing a blank screen.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">⚙️</div>
+        <h3>Asynchronous File Reads</h3>
+        <p>HTML files are served using <code>fs.readFile</code> asynchronously, keeping the server responsive even under multiple simultaneous requests.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🎨</div>
+        <h3>Styled Pages</h3>
+        <p>All pages share a consistent design through a single external CSS file, served by the same Node.js server.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📦</div>
+        <h3>Modular Code</h3>
+        <p>The server logic is split into <code>server.js</code> and <code>router.js</code> — each file has a single responsibility and is easy to extend.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📋</div>
+        <h3>HTTP Status Codes</h3>
+        <p>Responses include proper status codes — 200 for success, 404 for not found, and 500 for internal server errors.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Built with <span>Node.js</span> &mdash; Assignment 6 &copy; 2024</p>
+  </footer>
+
+</body>
+</html>

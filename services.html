@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services – MyWebsite</title>
+  <link rel="stylesheet" href="/public/css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="/home" class="logo">MyWebsite</a>
+    <ul>
+      <li><a href="/home">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/services" class="active">Services</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h1>Our <span>Services</span></h1>
+    <p>Everything this server handles — from routing and file serving to error management and CSS delivery.</p>
+  </section>
+
+  <!-- Main Content -->
+  <main>
+    <h2 class="section-title">What This Server <span>Does</span></h2>
+    <p class="section-subtitle">A breakdown of every capability built into this project.</p>
+
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="icon">🗺️</div>
+        <h3>URL Routing</h3>
+        <p>Incoming request URLs are matched against a route map. Valid paths return the correct page; everything else hits the 404 handler.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📄</div>
+        <h3>Static HTML Serving</h3>
+        <p>HTML files are read from the <code>pages/</code> folder using async <code>fs.readFile</code> and sent with a <code>200 OK</code> status and correct content type.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🎨</div>
+        <h3>CSS File Serving</h3>
+        <p>The router detects requests to <code>/public/css/</code> and serves the stylesheet with the proper <code>text/css</code> MIME type so pages render correctly.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🚫</div>
+        <h3>Custom 404 Page</h3>
+        <p>Any undefined route returns a styled 404 page with a <code>404 Not Found</code> status code — no blank screens or raw error dumps.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🔥</div>
+        <h3>500 Error Handling</h3>
+        <p>If a file that should exist can't be read (disk error, permission issue), the server responds with a <code>500 Internal Server Error</code> and logs the issue.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📝</div>
+        <h3>Request Logging</h3>
+        <p>Every request is logged to the console with a timestamp, HTTP method, and URL path — making it easy to debug and monitor traffic during development.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🧩</div>
+        <h3>Modular Architecture</h3>
+        <p>Logic is split across <code>server.js</code> (setup & listen) and <code>router.js</code> (routing & file serving), following the single-responsibility principle.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">⚡</div>
+        <h3>Non-Blocking I/O</h3>
+        <p>File reads use Node's asynchronous API so the server never blocks while waiting for disk — it stays responsive to all other requests in the meantime.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Built with <span>Node.js</span> &mdash; Assignment 6 &copy; 2024</p>
+  </footer>
+
+</body>
+</html>

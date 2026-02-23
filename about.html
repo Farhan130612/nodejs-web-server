@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About – MyWebsite</title>
+  <link rel="stylesheet" href="/public/css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="/home" class="logo">MyWebsite</a>
+    <ul>
+      <li><a href="/home">Home</a></li>
+      <li><a href="/about" class="active">About</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h1>About <span>Us</span></h1>
+    <p>Learn about the project, the technology behind it, and what makes this server tick.</p>
+  </section>
+
+  <!-- Main Content -->
+  <main>
+    <div class="about-grid">
+
+      <!-- Left: Text -->
+      <div class="about-text">
+        <h2>Building the Web, <span style="color:#e94560;">One Route at a Time</span></h2>
+        <p>
+          This project is a demonstration of how a lightweight web server can be built
+          from scratch using only Node.js's built-in <strong>http</strong> and <strong>fs</strong> modules —
+          no Express, no third-party libraries.
+        </p>
+        <p>
+          The server reads HTML files from the <code>pages/</code> directory and serves
+          them based on the incoming request URL. Routing logic is cleanly separated into
+          its own module, making the codebase easy to maintain and extend.
+        </p>
+        <p>
+          CSS is served as a static file by detecting the <code>/public/css/</code> path
+          in the router, so all pages share one consistent stylesheet without duplicating styles.
+        </p>
+      </div>
+
+      <!-- Right: Stats -->
+      <div class="stats">
+        <div class="stat-box">
+          <div class="number">4</div>
+          <div class="label">HTML Pages Served</div>
+        </div>
+        <div class="stat-box">
+          <div class="number">0</div>
+          <div class="label">External Libraries</div>
+        </div>
+        <div class="stat-box">
+          <div class="number">200</div>
+          <div class="label">Success Status Code</div>
+        </div>
+        <div class="stat-box">
+          <div class="number">404</div>
+          <div class="label">Custom Error Page</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Tech Cards -->
+    <h2 class="section-title" style="margin-top:60px;">Technologies <span>Used</span></h2>
+    <div class="card-grid" style="margin-top:24px;">
+
+      <div class="card">
+        <div class="icon">🟩</div>
+        <h3>Node.js</h3>
+        <p>The JavaScript runtime that powers the server — event-driven, non-blocking, and fast.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📡</div>
+        <h3>http Module</h3>
+        <p>Node's built-in module for creating the HTTP server and handling request/response cycles.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📁</div>
+        <h3>fs Module</h3>
+        <p>Used to asynchronously read HTML files from disk and stream them to the client.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Built with <span>Node.js</span> &mdash; Assignment 6 &copy; 2024</p>
+  </footer>
+
+</body>
+</html>
